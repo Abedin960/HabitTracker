@@ -1,0 +1,17 @@
+[
+    {
+        "type": "Habit",
+        "name": "var ej svart",
+        "count": 0
+    },
+    {
+        "type": "Habit",
+        "name": "nuggets",
+        "count": 0
+    },
+    {
+        "type": "Habit",
+        "name": "popcorn",
+        "count": 0
+    }
+]
